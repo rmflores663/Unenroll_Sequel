@@ -4,9 +4,10 @@ using TMPro;
 public class Load_Win : MonoBehaviour 
 {
     [SerializeField] TMP_InputField inputField;
-    [SerializeField] GameObject Win_Level;
+    [SerializeField] GameObject Next_Level;
     [SerializeField] GameObject Lose_Level;
     [SerializeField] GameObject This_Level;
+    [SerializeField] string expectedInput = "RRRRLLLRL";
 
 
     public void ValidateInput()
@@ -16,9 +17,9 @@ public class Load_Win : MonoBehaviour
         input = input.Replace(" ", string.Empty);
         input = input.Replace(",", string.Empty);
 
-        if (input == "RRRRLLLRL")
+        if (input == expectedInput)
         {
-            Win_Level.SetActive(true);
+            Next_Level.SetActive(true);
             This_Level.SetActive(false);
         }
         else
