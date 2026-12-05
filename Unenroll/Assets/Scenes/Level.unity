@@ -11308,8 +11308,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 823269692}
-        m_TargetAssemblyTypeName: Timer, Assembly-CSharp
-        m_MethodName: 
+        m_TargetAssemblyTypeName: Load_Next_Level, Assembly-CSharp
+        m_MethodName: Load_Next_Level_Invoke
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -14029,7 +14029,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50f300e39fc409942847320483bf388c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Load_Next_Level
-  Load_Level: {fileID: 1810793833}
+  Load_Level: {fileID: 1916025459}
   This_Level: {fileID: 103157769}
   clicksRequired: 1
 --- !u!1 &1011047381
