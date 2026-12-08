@@ -510,15 +510,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 462968380}
-  - {fileID: 323398079}
-  - {fileID: 1592698089}
-  - {fileID: 517121887}
-  - {fileID: 664754675}
-  - {fileID: 102292975}
-  - {fileID: 1703792965}
-  This_Button: {fileID: 384143127}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!114 &28443454
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -595,8 +588,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -3271,15 +3264,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 384143127}
-  - {fileID: 323398079}
-  - {fileID: 1592698089}
-  - {fileID: 462968380}
-  - {fileID: 664754675}
-  - {fileID: 102292975}
-  - {fileID: 1703792965}
-  This_Button: {fileID: 517121887}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!114 &258528362
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3356,8 +3342,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -4161,15 +4147,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 384143127}
-  - {fileID: 323398079}
-  - {fileID: 1592698089}
-  - {fileID: 517121887}
-  - {fileID: 664754675}
-  - {fileID: 462968380}
-  - {fileID: 1703792965}
-  This_Button: {fileID: 102292975}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!114 &353165851
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4246,8 +4225,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -5860,15 +5839,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 384143127}
-  - {fileID: 323398079}
-  - {fileID: 462968380}
-  - {fileID: 517121887}
-  - {fileID: 664754675}
-  - {fileID: 102292975}
-  - {fileID: 1703792965}
-  This_Button: {fileID: 1592698089}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!114 &447856175
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5945,8 +5917,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -9063,15 +9035,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 384143127}
-  - {fileID: 323398079}
-  - {fileID: 1592698089}
-  - {fileID: 517121887}
-  - {fileID: 462968380}
-  - {fileID: 102292975}
-  - {fileID: 1703792965}
-  This_Button: {fileID: 664754675}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!114 &620038644
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9148,8 +9113,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -11488,8 +11453,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -14495,15 +14460,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 384143127}
-  - {fileID: 462968380}
-  - {fileID: 1592698089}
-  - {fileID: 517121887}
-  - {fileID: 664754675}
-  - {fileID: 102292975}
-  - {fileID: 1703792965}
-  This_Button: {fileID: 323398079}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!114 &1032314337
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14580,8 +14538,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -20223,8 +20181,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -20253,15 +20211,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 384143127}
-  - {fileID: 323398079}
-  - {fileID: 1592698089}
-  - {fileID: 517121887}
-  - {fileID: 664754675}
-  - {fileID: 102292975}
-  - {fileID: 1703792965}
-  This_Button: {fileID: 462968380}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!1 &1492955219
 GameObject:
   m_ObjectHideFlags: 0
@@ -25157,15 +25108,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9968ff9a3323a45cba974010fc11dc6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TicTacToe
-  OtherButtons:
-  - {fileID: 384143127}
-  - {fileID: 323398079}
-  - {fileID: 1592698089}
-  - {fileID: 517121887}
-  - {fileID: 664754675}
-  - {fileID: 102292975}
-  - {fileID: 462968380}
-  This_Button: {fileID: 1703792965}
+  xImage: {fileID: -88845033, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  oImage: {fileID: -1117545264, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
 --- !u!114 &1814570704
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25242,8 +25186,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 918329947, guid: 1378fd03a2eed6e4bb3ea9e91ea5595c, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4

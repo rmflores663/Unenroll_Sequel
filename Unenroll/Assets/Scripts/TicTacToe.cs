@@ -13,47 +13,37 @@ public class TicTacToe : MonoBehaviour
 
     void Start()
     {
-        This_Button = GetMarkImage(this);
-        if (This_Button != null)
-        {
-            This_Button.sprite = null;
-            This_Button.enabled = false;
-        }
+        This_Button = GetComponent<Image>();
 
-        TicTacToe[] allButtons = FindObjectsByType<TicTacToe>(FindObjectsSortMode.None);
-        foreach (TicTacToe other in allButtons)
+        foreach (Transform sibling in transform.parent)
         {
-            if (other == this) continue;
+            if (sibling == transform) continue;
+            if (sibling.GetComponent<TicTacToe>() == null) continue;
 
-            Image img = GetMarkImage(other);
-            if (img != null) OtherButtons.Add(img);
+            Image img = sibling.GetComponent<Image>();
+            if (img == null)
+            {
+                continue;
+            }
+
+            OtherButtons.Add(img);
         }
     }
 
-    static Image GetMarkImage(TicTacToe button)
-    {
-        foreach (Image img in button.GetComponentsInChildren<Image>(true))
-        {
-            if (img.gameObject != button.gameObject)
-                return img;
-        }
-
-        return null;
-    }
 
     bool hasPressed = false;
 
     public void PlayerClick()
     {
         if(hasPressed) return;
-        if(This_Button.sprite != null) return;
+        if(This_Button.sprite == xImage || This_Button.sprite == oImage) return;
 
         hasPressed = true;
         SetSprite(This_Button, oImage);
 
         foreach (Image img in OtherButtons)
         {
-            if (img.sprite == null)
+            if (img.sprite != xImage && img.sprite != oImage)
             {
                 SetSprite(img, xImage);
                 break;
