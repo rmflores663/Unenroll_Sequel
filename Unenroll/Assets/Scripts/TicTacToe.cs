@@ -1,27 +1,69 @@
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
+using System.Collections.Generic;
 
 public class TicTacToe : MonoBehaviour
 {
-    [SerializeField] TextMeshProUGUI[] OtherButtons;
-    [SerializeField] TextMeshProUGUI This_Button;
+    [SerializeField] Sprite xImage;
+    [SerializeField] Sprite oImage;
+
+    Image This_Button;
+    List<Image> OtherButtons = new List<Image>();
+
+    void Start()
+    {
+        This_Button = GetMarkImage(this);
+        if (This_Button != null)
+        {
+            This_Button.sprite = null;
+            This_Button.enabled = false;
+        }
+
+        TicTacToe[] allButtons = FindObjectsByType<TicTacToe>(FindObjectsSortMode.None);
+        foreach (TicTacToe other in allButtons)
+        {
+            if (other == this) continue;
+
+            Image img = GetMarkImage(other);
+            if (img != null) OtherButtons.Add(img);
+        }
+    }
+
+    static Image GetMarkImage(TicTacToe button)
+    {
+        foreach (Image img in button.GetComponentsInChildren<Image>(true))
+        {
+            if (img.gameObject != button.gameObject)
+                return img;
+        }
+
+        return null;
+    }
+
     bool hasPressed = false;
 
     public void PlayerClick()
     {
         if(hasPressed) return;
+        if(This_Button.sprite != null) return;
 
         hasPressed = true;
-        //TextMeshProUGUI This_Button = GetComponent<TextMeshProUGUI>();
-        This_Button.text = "O";
+        SetSprite(This_Button, oImage);
 
-        for(int i = 0; i < OtherButtons.Length; i++)
+        foreach (Image img in OtherButtons)
         {
-            if(OtherButtons[i].text == "")
+            if (img.sprite == null)
             {
-                OtherButtons[i].text = "X";
+                SetSprite(img, xImage);
                 break;
             }
         }
+    }
+
+    void SetSprite(Image target, Sprite sprite)
+    {
+        target.sprite = sprite;
+        target.enabled = true;
     }
 }
