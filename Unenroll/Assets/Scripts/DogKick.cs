@@ -10,7 +10,10 @@ public class DogKick : MonoBehaviour
     [SerializeField] GameObject Dog;
     [SerializeField] GameObject Leg;
     [SerializeField] Sprite[] sprites;
-    
+    [SerializeField] AudioSource golfAudio;
+    [SerializeField] AudioSource scream;
+    [SerializeField] AudioSource sadDog;
+
     [Header("Fly Off Settings")]
     [SerializeField] Vector2 flyDirection = new Vector2(1f, 0.5f);
     [SerializeField] float flySpeed = 1500f;
@@ -27,12 +30,15 @@ public class DogKick : MonoBehaviour
 
         if(numPresses == 2)
         {
+            scream.Play();
+            golfAudio.Play();
             StartCoroutine(FlyOff());
         }
         else
         {
             if (numPresses < sprites.Length)
             {
+                sadDog.Play();
                 Dog.GetComponent<Image>().sprite = sprites[numPresses];
             }
             numPresses++;
