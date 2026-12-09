@@ -5,12 +5,14 @@ public class AddToBag : MonoBehaviour
 {
     private int count;
 
+    AudioSource audio;
+
     public TMP_Text text;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        audio = gameObject.GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -22,5 +24,6 @@ public class AddToBag : MonoBehaviour
     public void increase_Count()
     {
         count++;
+        audio.Play();
     }
 }
