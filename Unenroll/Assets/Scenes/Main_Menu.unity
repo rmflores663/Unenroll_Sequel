@@ -1134,6 +1134,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 73795101}
     m_Modifications:
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 5257727036241788363, guid: b2b86a3393a8b72408b1377a8d7d12d4, type: 3}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 738688042802279217, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Name
       value: Sold_Item (4)
@@ -1141,6 +1161,10 @@ PrefabInstance:
     - target: {fileID: 1473213306655802912, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2230033908634893565, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $64.85
       objectReference: {fileID: 0}
     - target: {fileID: 4568223075448939753, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Pivot.x
@@ -1225,6 +1249,14 @@ PrefabInstance:
     - target: {fileID: 5212760542540096508, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5839019960027919263, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: Punk Alt Shirt
+      objectReference: {fileID: 0}
+    - target: {fileID: 7204158507124659207, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $65.00
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1396,6 +1428,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 73795101}
     m_Modifications:
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4736858761592746467, guid: b2b86a3393a8b72408b1377a8d7d12d4, type: 3}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 738688042802279217, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Name
       value: Sold_Item (2)
@@ -1403,6 +1455,10 @@ PrefabInstance:
     - target: {fileID: 1473213306655802912, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2230033908634893565, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $15.47
       objectReference: {fileID: 0}
     - target: {fileID: 4568223075448939753, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Pivot.x
@@ -1487,6 +1543,14 @@ PrefabInstance:
     - target: {fileID: 5212760542540096508, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5839019960027919263, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: Eraser
+      objectReference: {fileID: 0}
+    - target: {fileID: 7204158507124659207, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $12.99
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4128,6 +4192,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 73795101}
     m_Modifications:
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -9070710616007760844, guid: b2b86a3393a8b72408b1377a8d7d12d4, type: 3}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 738688042802279217, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Name
       value: Sold_Item (5)
@@ -4135,6 +4219,10 @@ PrefabInstance:
     - target: {fileID: 1473213306655802912, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2230033908634893565, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $68.56
       objectReference: {fileID: 0}
     - target: {fileID: 4568223075448939753, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Pivot.x
@@ -4219,6 +4307,14 @@ PrefabInstance:
     - target: {fileID: 5212760542540096508, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5839019960027919263, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: Rare Plush
+      objectReference: {fileID: 0}
+    - target: {fileID: 7204158507124659207, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $65.00
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5798,6 +5894,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1636267130}
     m_Modifications:
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 8874367708206420574, guid: b2b86a3393a8b72408b1377a8d7d12d4, type: 3}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 738688042802279217, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Name
       value: Sold_Item (3)
@@ -5906,6 +6022,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4852755782953857537, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $32.88
+      objectReference: {fileID: 0}
     - target: {fileID: 5136136309710691852, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Layer
       value: 4
@@ -5913,6 +6033,10 @@ PrefabInstance:
     - target: {fileID: 5212760542540096508, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Layer
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5839019960027919263, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: Blurple Shoe
       objectReference: {fileID: 0}
     - target: {fileID: 6205693592440328838, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Layer
@@ -6528,6 +6652,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 73795101}
     m_Modifications:
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1284644753768414043, guid: 1336c1814d495574ea1bf8c116e7bf3b, type: 3}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 738688042802279217, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Name
       value: Sold_Item (6)
@@ -6535,6 +6675,10 @@ PrefabInstance:
     - target: {fileID: 1473213306655802912, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2230033908634893565, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $86.57
       objectReference: {fileID: 0}
     - target: {fileID: 4568223075448939753, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Pivot.x
@@ -6619,6 +6763,14 @@ PrefabInstance:
     - target: {fileID: 5212760542540096508, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5839019960027919263, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: EVIL 3 Pack
+      objectReference: {fileID: 0}
+    - target: {fileID: 7204158507124659207, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $67.67
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7065,6 +7217,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 73795101}
     m_Modifications:
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -8524756892694047697, guid: b2b86a3393a8b72408b1377a8d7d12d4, type: 3}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 738688042802279217, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Name
       value: Sold_Item
@@ -7072,6 +7244,10 @@ PrefabInstance:
     - target: {fileID: 1473213306655802912, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2230033908634893565, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $12.99
       objectReference: {fileID: 0}
     - target: {fileID: 4568223075448939753, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Pivot.x
@@ -7156,6 +7332,14 @@ PrefabInstance:
     - target: {fileID: 5212760542540096508, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5839019960027919263, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: 1c Pencil
+      objectReference: {fileID: 0}
+    - target: {fileID: 7204158507124659207, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $6.99
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7648,6 +7832,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 73795101}
     m_Modifications:
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6594302568765280030, guid: b2b86a3393a8b72408b1377a8d7d12d4, type: 3}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 179395652346553454, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 738688042802279217, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Name
       value: Sold_Item (1)
@@ -7655,6 +7859,10 @@ PrefabInstance:
     - target: {fileID: 1473213306655802912, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2230033908634893565, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $32.24
       objectReference: {fileID: 0}
     - target: {fileID: 4568223075448939753, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_Pivot.x
@@ -7739,6 +7947,14 @@ PrefabInstance:
     - target: {fileID: 5212760542540096508, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5839019960027919263, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: No Stretch Jeans
+      objectReference: {fileID: 0}
+    - target: {fileID: 7204158507124659207, guid: 6bf44878d4ea7ee48b8b4b398ea70fbd, type: 3}
+      propertyPath: m_text
+      value: $32.00
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
