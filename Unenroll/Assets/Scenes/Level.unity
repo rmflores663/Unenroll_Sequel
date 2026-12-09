@@ -19779,6 +19779,8 @@ MonoBehaviour:
   - {fileID: 773170680}
   - {fileID: 1224005210}
   - {fileID: 955661754}
+  - {fileID: 1310781906}
+  - {fileID: 1810793833}
 --- !u!1 &1473930455
 GameObject:
   m_ObjectHideFlags: 0
@@ -26444,7 +26446,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: L For Left, R for Right
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

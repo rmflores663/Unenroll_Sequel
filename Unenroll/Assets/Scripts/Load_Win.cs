@@ -13,7 +13,7 @@ public class Load_Win : MonoBehaviour
     public void ValidateInput()
     {
         string input = inputField.text;
-        input = input.ToUpper();
+        //input = input.ToUpper();
         input = input.Replace(" ", string.Empty);
         input = input.Replace(",", string.Empty);
 
